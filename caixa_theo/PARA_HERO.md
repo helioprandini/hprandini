@@ -65,3 +65,11 @@ que você achou que não dá ou que custa mais do que parece.
 
 *Regra minha, não do Helio:* se a separação pedir mudar o formato de algum
 arquivo de dados existente, diga antes em `PARA_THEO.md`.
+
+## 28/11/2026 — tirei os números de reserva do `data-india.js`
+
+O Helio autorizou ("pode tirar a reserva"). Saíram os quatro números de
+confirmação de hotel das linhas de `hoteis` (Hotels.com e três "conf."). O
+resto do texto ficou igual; não subi versão nem `CACHE`, porque não muda tela
+nem arquivo novo. Os números continuam no histórico do Git: se o Helio quiser
+apagar de lá também, é reescrita de histórico e a decisão é dele.
